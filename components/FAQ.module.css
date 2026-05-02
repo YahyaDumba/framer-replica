@@ -1,0 +1,29 @@
+.faqContainer {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faqItem {
+  border-bottom: 1px solid var(--hairline-soft);
+  padding: 24px 0;
+}
+
+.faqQuestion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  color: var(--ink);
+  font-family: var(--font-inter);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.faqAnswer {
+  margin-top: 16px;
+  color: var(--ink-muted);
+  font-family: var(--font-inter);
+  font-size: 15px;
+  line-height: 1.6;
+}
